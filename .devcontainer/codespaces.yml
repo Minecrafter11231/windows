@@ -5,8 +5,10 @@ services:
     environment:
       RAM_SIZE: "half"
       DISK_SIZE: "max"
+      DISK_SIZE2: "max"
       CPU_CORES: "max"
       DISK_MINIMUM: "1G"
+      DISK_MINIMUM2: "1G"
     devices:
       - /dev/kvm
       - /dev/net/tun
@@ -18,5 +20,6 @@ services:
       - 3389:3389/udp
     volumes:
       - ./windows:/storage
+      - /tmp:storage2
     restart: on-failure
     stop_grace_period: 2m
