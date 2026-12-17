@@ -20,6 +20,6 @@ services:
       - 3389:3389/udp
     volumes:
       - ./windows:/storage
-      - /tmp:storage2
+      - /tmp:/storage2
     restart: on-failure
     stop_grace_period: 2m
